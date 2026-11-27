@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Support ADNYAN Research & Educational Trust through your contribution towards education, humanitarian support and community welfare.">
+
+    <title>Donate Now | ADNYAN Research & Educational Trust</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/donate.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo-area">
+
+                <img src="images/logo.png" alt="ADNYAN Logo">
+
+                <div class="logo-text">
+                    <h2>ADNYAN</h2>
+                    <p>Research &amp; Educational Trust</p>
+                </div>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <nav class="navbar" id="navbar">
+
+                <a href="index.html">Home</a>
+
+                <a href="aboutus.html">About Us</a>
+
+                <div class="nav-dropdown">
+
+                    <div class="nav-work-link">
+
+                        <a href="ourwork.html">Our Work</a>
+
+                        <button type="button"
+                            class="work-dropdown-toggle"
+                            id="workDropdownToggle"
+                            aria-label="Show Our Work categories"
+                            aria-expanded="false"
+                            aria-controls="workDropdownMenu">
+
+                            <i class="fa-solid fa-chevron-down"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="work-dropdown-menu" id="workDropdownMenu">
+
+                        <a href="ourwork.html?work=food">Food &amp; Humanitarian Support</a>
+
+                        <a href="ourwork.html?work=education">Education &amp; Child Welfare</a>
+
+                        <a href="ourwork.html?work=healthcare">Healthcare &amp; Medical Assistance</a>
+
+                        <a href="ourwork.html?work=disaster">Disaster Relief</a>
+
+                        <a href="ourwork.html?work=rights">Rights &amp; Community Welfare</a>
+
+                    </div>
+
+                </div>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="volunteer.html">Volunteer</a>
+
+                <a href="contactus.html">Contact Us</a>
+
+                <a href="donate.html" class="nav-donate active">Donate Now</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         DONATION HERO
+    ========================================= -->
+
+    <section class="donate-hero">
+
+        <div class="hero-content">
+
+            <p class="section-label">YOUR KINDNESS MATTERS</p>
+
+            <h1>Give Hope.<br><span>Make a Difference.</span></h1>
+
+            <p>
+                A small act of kindness can create meaningful change.
+                Your contribution helps us continue our efforts
+                towards a better and more caring society.
+            </p>
+
+            <a href="#donation-section" class="primary-btn">
+
+                Support Our Initiatives
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/donate.jpg"
+                alt="ADNYAN community support initiatives">
+
+            <div class="hero-image-caption">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Together, We Can Make a Difference
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         DONATION MESSAGE
+    ========================================= -->
+
+    <section class="donation-message">
+
+        <p class="section-label">BE A PART OF THE CHANGE</p>
+
+        <h2>Every Contribution Has a Purpose.</h2>
+
+        <p>
+            Your support helps us work towards education,
+            food assistance, healthcare and community welfare.
+        </p>
+
+    </section>
+
+
+    <!-- =========================================
+         DONATION AMOUNT AND QR CODE
+    ========================================= -->
+
+    <section class="donation-section" id="donation-section">
+
+        <div class="donation-heading">
+
+            <p class="section-label">SUPPORT ADNYAN</p>
+
+            <h2>Make Your Contribution</h2>
+
+            <p>
+                Choose an amount and scan the QR code
+                using your preferred UPI application.
+            </p>
+
+        </div>
+
+
+        <div class="donation-container">
+
+            <!-- AMOUNT SELECTION -->
+
+            <div class="amount-card">
+
+                <h3>Choose Your Amount</h3>
+
+                <p class="card-description">
+                    Every contribution, big or small, is valuable.
+                </p>
+
+                <div class="amount-grid">
+
+                    <button type="button"
+                        class="amount-btn active"
+                        data-amount="500">
+
+                        ₹500
+
+                    </button>
+
+                    <button type="button"
+                        class="amount-btn"
+                        data-amount="1000">
+
+                        ₹1,000
+
+                    </button>
+
+                    <button type="button"
+                        class="amount-btn"
+                        data-amount="2000">
+
+                        ₹2,000
+
+                    </button>
+
+                    <button type="button"
+                        class="amount-btn"
+                        data-amount="5000">
+
+                        ₹5,000
+
+                    </button>
+
+                </div>
+
+
+                <div class="custom-amount">
+
+                    <label for="customAmount">
+                        Or Enter a Custom Amount
+                    </label>
+
+                    <div class="custom-input">
+
+                        <span>₹</span>
+
+                        <input type="number"
+                            id="customAmount"
+                            min="1"
+                            step="1"
+                            placeholder="Enter amount">
+
+                    </div>
+
+                </div>
+
+
+                <div class="selected-amount">
+
+                    <p>Your Selected Contribution</p>
+
+                    <h2 id="selectedAmount">₹500</h2>
+
+                </div>
+
+
+                <div class="amount-note">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Your kindness can make a difference.
+
+                </div>
+
+            </div>
+
+
+            <!-- QR CODE -->
+
+            <div class="qr-card">
+
+                <p class="qr-label">SCAN &amp; CONTRIBUTE</p>
+
+                <h3>Support Our Initiatives</h3>
+
+                <p class="qr-description">
+                    Scan this QR code using any supported
+                    UPI application to make your contribution.
+                </p>
+
+                <div class="qr-image">
+
+                    <img src="images/qrcode.jpeg"
+                        alt="ADNYAN donation QR code">
+
+                </div>
+
+                <div class="qr-payment-amount">
+
+                    <p>Enter this amount in your UPI app</p>
+
+                    <h2 id="qrAmount">₹500</h2>
+
+                </div>
+
+                <div class="qr-instructions">
+
+                    <p>
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        Open your UPI application
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-qrcode"></i>
+                        Scan the QR code
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        Enter your selected amount
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <div class="footer-brand">
+
+                    <img src="images/logo.png" alt="ADNYAN Logo">
+
+                    <div>
+                        <h2>ADNYAN</h2>
+                        <p>Research &amp; Educational Trust</p>
+                    </div>
+
+                </div>
+
+                <p class="footer-description">
+                    Serving humanity, empowering communities and
+                    building a better future.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="https://wa.me/919930348149"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-icon whatsapp"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+                    <a href="#" class="social-icon facebook"
+                        aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#" class="social-icon instagram"
+                        aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="aboutus.html">About Us</a>
+                <a href="ourwork.html">Our Work</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="donate.html">Donate Now</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>Shetty Vijay S.</p>
+
+                <p>Managing Trustee</p>
+
+                <p>ADNYAN Research &amp; Educational Trust</p>
+
+                <p>
+                    Post Box No. 5222, Dadar Head Office,
+                    Dadar (E), Mumbai - 400014,
+                    Maharashtra, India.
+                </p>
+
+                <p>
+                    <a href="tel:+919930348149">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +91 99303 48149
+
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="year">2026</span>
+                ADNYAN Research &amp; Educational Trust.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button id="backToTop" class="back-to-top"
+        aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/donate.js"></script>
+
+</body>
+
+</html>

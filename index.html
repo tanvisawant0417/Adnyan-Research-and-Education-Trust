@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ADNYAN Research & Educational Trust</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo-area">
+
+                <img src="images/logo.png" alt="ADNYAN Logo">
+
+                <div class="logo-text">
+                    <h2>ADNYAN</h2>
+                    <p>Research & Educational Trust</p>
+                </div>
+
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <nav class="navbar" id="navbar">
+
+                <a href="index.html" class="active">Home</a>
+                <a href="aboutus.html">About Us</a>
+                <div class="nav-dropdown">
+                    <div class="nav-work-link">
+                        <a href="ourwork.html">Our Work</a>
+                        <button type="button"
+                                class="work-dropdown-toggle"
+                                id="workDropdownToggle"
+                                aria-label="Show Our Work categories"
+                                aria-expanded="false"
+                                aria-controls="workDropdownMenu">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="work-dropdown-menu" id="workDropdownMenu">
+                        <a href="ourwork.html?work=food">Food & Humanitarian Support</a>
+                        <a href="ourwork.html?work=education">Education & Child Welfare</a>
+                        <a href="ourwork.html?work=healthcare">Healthcare & Medical Assistance</a>
+                        <a href="ourwork.html?work=disaster">Disaster Relief</a>
+                        <a href="ourwork.html?work=rights">Rights & Community Welfare</a>
+                    </div>
+                </div>
+                <a href="gallery.html">Gallery</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="donate.html" class="nav-donate">Donate Now</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= BANNER SLIDER ================= -->
+
+    <section class="hero-slider">
+
+        <div class="slider-track" id="sliderTrack">
+
+
+            <!-- BANNER 1 -->
+
+            <div class="hero-slide">
+
+                <img src="images/banner1.png"
+                     alt="ADNYAN community initiatives">
+
+                <div class="banner-overlay">
+
+                    <div class="banner-caption">
+
+                        <span>WELCOME TO ADNYAN</span>
+
+                        <h1>Serving Humanity,<br>Creating Hope</h1>
+
+                        <p>
+                            Together, we can create opportunities and
+                            build a better future for communities.
+                        </p>
+
+                        <a href="ourwork.html" class="read-more">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BANNER 2 -->
+
+            <div class="hero-slide">
+
+                <img src="images/banner2.png"
+                     alt="Supporting communities">
+
+                <div class="banner-overlay">
+
+                    <div class="banner-caption">
+
+                        <span>BE A PART OF CHANGE</span>
+
+                        <h1>Your Support Can<br>Change Lives</h1>
+
+                        <p>
+                            Every contribution helps us continue our
+                            journey of service and compassion.
+                        </p>
+
+                        <a href="donate.html" class="read-more">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BANNER 3 -->
+
+            <div class="hero-slide">
+
+                <img src="images/banner3.png"
+                     alt="ADNYAN activities">
+
+                <div class="banner-overlay">
+
+                    <div class="banner-caption">
+
+                        <span>OUR INITIATIVES</span>
+
+                        <h1>Small Efforts,<br>Meaningful Impact</h1>
+
+                        <p>
+                            Discover our work in education, healthcare
+                            and humanitarian assistance.
+                        </p>
+
+                        <a href="ourwork.html" class="read-more">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BANNER 4 -->
+
+            <div class="hero-slide">
+
+                <img src="images/banner4.png"
+                     alt="ADNYAN social welfare">
+
+                <div class="banner-overlay">
+
+                    <div class="banner-caption">
+
+                        <span>18+ YEARS OF SERVICE</span>
+
+                        <h1>Empowering Communities,<br>Transforming Lives</h1>
+
+                        <p>
+                            Working towards a future filled with dignity,
+                            opportunity and hope.
+                        </p>
+
+                        <a href="aboutus.html" class="read-more">
+                            Read More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SLIDER ARROWS -->
+
+        <button class="slider-arrow prev"
+                id="prevBtn"
+                aria-label="Previous slide">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <button class="slider-arrow next"
+                id="nextBtn"
+                aria-label="Next slide">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+
+        <!-- SLIDER DOTS -->
+
+        <div class="slider-dots">
+
+            <button class="dot active"
+                    data-slide="0"
+                    aria-label="Slide 1"></button>
+
+            <button class="dot"
+                    data-slide="1"
+                    aria-label="Slide 2"></button>
+
+            <button class="dot"
+                    data-slide="2"
+                    aria-label="Slide 3"></button>
+
+            <button class="dot"
+                    data-slide="3"
+                    aria-label="Slide 4"></button>
+
+        </div>
+
+    </section>
+
+
+   
+    <!-- ================= ABOUT ADNYAN ================= -->
+
+    <section class="about-home" id="about">
+
+        <div class="about-container">
+
+            <div class="about-content">
+
+                <span class="section-label">ABOUT ADNYAN</span>
+
+                <h2>
+                    18 Years of Service,
+                    <span>Empowering Communities</span>
+                    & Transforming Lives
+                </h2>
+
+                <div class="about-line"></div>
+
+                <p>
+                    Adnyan Research & Educational Trust is a Mumbai-based
+                    Non-Governmental Organisation dedicated to social
+                    welfare, education, healthcare, humanitarian assistance
+                    and community development.
+                </p>
+
+                <p>
+                    For over 18 years, the Trust has been working towards
+                    uplifting underprivileged children, women, senior
+                    citizens, persons with disabilities and marginalised
+                    communities.
+                </p>
+
+                <p>
+                    With a strong belief in compassion, dignity and service,
+                    we continue our journey of creating opportunities and
+                    building a better future for all.
+                </p>
+
+                <a href="aboutus.html" class="about-btn">
+                    Read More <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="about-image">
+
+                <img src="images/about.png"
+                     alt="ADNYAN community work">
+
+                <div class="about-experience">
+
+                    <h3>18+</h3>
+                    <p>Years of Service</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OUR INITIATIVES ================= -->
+
+    <section class="initiatives-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHAT WE DO</span>
+
+            <h2>Our <span>Initiatives</span></h2>
+
+            <p>
+                Working together to support communities and create
+                meaningful change.
+            </p>
+
+        </div>
+
+
+        <div class="initiatives-container">
+
+
+            <!-- FOOD SUPPORT -->
+
+            <div class="initiative-card">
+
+                <img src="images/food.jpeg"
+                     alt="Food and humanitarian support">
+
+                <div class="initiative-content">
+
+                    <h3>Food & Humanitarian Support</h3>
+
+                    <p>
+                        Supporting people in need through food distribution,
+                        essential supplies and humanitarian assistance.
+                    </p>
+
+                    <a href="ourwork.html">
+                        Read More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="initiative-card">
+
+                <img src="images/education.png"
+                     alt="Education and child welfare">
+
+                <div class="initiative-content">
+
+                    <h3>Education & Child Welfare</h3>
+
+                    <p>
+                        Encouraging education and supporting children
+                        through educational kits and learning opportunities.
+                    </p>
+
+                    <a href="ourwork.html">
+                        Read More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HEALTHCARE -->
+
+            <div class="initiative-card">
+
+                <img src="images/healthcare.png"
+                     alt="Healthcare assistance">
+
+                <div class="initiative-content">
+
+                    <h3>Healthcare & Medical Assistance</h3>
+
+                    <p>
+                        Extending medical assistance and supporting
+                        vulnerable individuals with healthcare needs.
+                    </p>
+
+                    <a href="ourwork.html">
+                        Read More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="explore-work">
+
+            <a href="ourwork.html" class="primary-btn">
+                Explore All Our Work
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= OUR IMPACT ================= -->
+
+    <section class="impact-section" id="impact">
+
+        <div class="impact-heading">
+            <span class="section-label">OUR JOURNEY • OUR PURPOSE</span>
+            <h2>Our <span>Impact</span></h2>
+            <p>
+                Creating opportunities, encouraging learning and supporting
+                communities through compassion and service.
+            </p>
+        </div>
+
+        <div class="impact-highlights">
+
+            <div class="impact-item">
+                <h2>18+</h2>
+                <p>Years of Service</p>
+            </div>
+
+            <div class="impact-item">
+                <h2>Education</h2>
+                <p>Free Education & Learning Opportunities</p>
+            </div>
+
+            <div class="impact-item">
+                <h2>Creativity</h2>
+                <p>Arts & Creative Learning</p>
+            </div>
+
+            <div class="impact-item">
+                <h2>Community</h2>
+                <p>Care & Social Welfare</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SUPPORT OUR CAUSE ================= -->
+
+    <section class="support-section">
+
+        <div class="support-container">
+
+
+            <div class="support-content">
+
+                <span class="section-label">MAKE A DIFFERENCE</span>
+
+                <h2>Support Our <span>Cause</span></h2>
+
+                <p>
+                    Your contribution can help us continue our work in
+                    education, healthcare and humanitarian assistance.
+                    Every act of kindness makes a difference.
+                </p>
+
+                <ul>
+
+                    <li>
+                        Support educational opportunities for children.
+                    </li>
+
+                    <li>
+                        Help provide food and essential supplies.
+                    </li>
+
+                    <li>
+                        Support medical and humanitarian assistance.
+                    </li>
+
+                </ul>
+
+                <a href="donate.html" class="primary-btn">
+                    Donate Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="support-qr-card">
+
+                <h3>Scan to Support ADNYAN</h3>
+
+                <img src="images/qrcode.jpeg"
+                     class="qr-image"
+                     alt="Official ADNYAN donation QR code">
+
+                <p>
+                    Scan the QR code using your UPI application.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= JOIN US / VOLUNTEER ================= -->
+
+    <section class="join-volunteer-section">
+
+        <div class="join-volunteer-container">
+
+
+            <div class="join-volunteer-image">
+
+                <img src="images/volunteer.png"
+                     alt="Join ADNYAN as a volunteer">
+
+            </div>
+
+
+            <div class="join-volunteer-content">
+
+                <span class="section-label">
+                    BE A PART OF OUR MISSION
+                </span>
+
+                <h2>
+                    Join Us & Become a
+                    <span>Volunteer</span>
+                </h2>
+
+                <p>
+                    Your time, kindness and dedication can make a
+                    meaningful difference in someone's life. Join
+                    ADNYAN Research & Educational Trust and become
+                    a part of our journey towards empowering
+                    communities and serving humanity.
+                </p>
+
+                <a href="volunteer.html" class="join-volunteer-btn">
+                    Join as a Volunteer
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT US ================= -->
+
+    <section class="contact-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">GET IN TOUCH</span>
+
+            <h2>Contact <span>Us</span></h2>
+
+            <p>
+                We would be happy to hear from you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <!-- ADDRESS -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <h3>Our Address</h3>
+
+                <p>
+                    Post Box No. 5222, Dadar Head Office,
+                    Dadar (E), Mumbai - 400014,
+                    Maharashtra, India.
+                </p>
+
+            </div>
+
+
+            <!-- PHONE -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <h3>Call Us</h3>
+
+                <p>
+                    <a href="tel:+919930348149">
+                        +91 99303 48149
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- MORE INFORMATION -->
+
+            <div class="contact-card">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <h3>Know More</h3>
+
+                <p>
+                    Learn more about our organisation and initiatives.
+                </p>
+
+                <a href="aboutus.html">
+                    Explore ADNYAN
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FINAL CALL TO ACTION ================= -->
+
+    <section class="final-cta-section">
+
+        <div class="final-cta-container">
+
+            <span>BE A PART OF THE CHANGE</span>
+
+            <h2>Together, We Can Make a Difference</h2>
+
+            <p>
+                Every small contribution can help create a brighter future.
+                Join ADNYAN in supporting communities through education,
+                care and compassion.
+            </p>
+
+            <div class="final-cta-buttons">
+
+                <a href="volunteer.html" class="final-cta-btn cta-volunteer">
+                    Become a Volunteer
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="donate.html" class="final-cta-btn cta-donate">
+                    Donate Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+
+            <!-- FOOTER ABOUT -->
+
+            <div class="footer-about">
+
+                <div class="footer-brand">
+
+                    <img src="images/logo.png" alt="ADNYAN Logo">
+
+                    <div>
+
+                        <h2>ADNYAN</h2>
+
+                        <p>Research & Educational Trust</p>
+
+                    </div>
+
+                </div>
+
+                <p class="footer-description">
+                    Serving humanity, empowering communities and
+                    building a better future.
+                </p>
+
+
+                <!-- SOCIAL MEDIA ICONS -->
+
+                <div class="footer-social">
+
+                    <a href="https://wa.me/919930348149"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon whatsapp"
+                       aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </a>
+
+
+                    <!-- Replace with the Trust's official Facebook URL -->
+
+                    <a href="#"
+                       class="social-icon facebook"
+                       aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+
+                    <!-- Replace with the Trust's official Instagram URL -->
+
+                    <a href="#"
+                       class="social-icon instagram"
+                       aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="aboutus.html">About Us</a>
+                <a href="ourwork.html">Our Work</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contactus.html">Contact Us</a>
+                <a href="donate.html">Donate Now</a>
+
+            </div>
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>Shetty Vijay S.</p>
+
+                <p>Managing Trustee</p>
+
+                <p>ADNYAN Research & Educational Trust</p>
+
+                <p>
+                    Post Box No. 5222, Dadar Head Office,
+                    Dadar (E), Mumbai - 400014,
+                    Maharashtra, India.
+                </p>
+
+                <p>
+                    <a href="tel:+919930348149">
+                        <i class="fa-solid fa-phone"></i>
+                        +91 99303 48149
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ADNYAN Research & Educational Trust.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button id="backToTop"
+            class="back-to-top"
+            aria-label="Back to top"
+            title="Back to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
