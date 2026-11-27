@@ -1,0 +1,1428 @@
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #174B3A;
+    --ivory: #F7F4EC;
+    --terracotta: #C87952;
+    --sage: #DCE8DF;
+    --charcoal: #252B28;
+    --white: #FFFFFF;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--charcoal);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.header {
+    background: var(--white);
+    width: 100%;
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.header-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 12px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-area img {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+}
+
+.logo-area h2 {
+    color: var(--green);
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.logo-area p {
+    color: #555;
+    font-size: 12px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    gap: 16px;
+}
+
+.navbar a {
+    color: var(--charcoal);
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--terracotta);
+}
+
+
+
+/* =========================================
+   OUR WORK HEADER DROPDOWN
+========================================= */
+
+.nav-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-work-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.work-dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 24px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--charcoal);
+    font-size: 11px;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.work-dropdown-toggle:hover {
+    color: var(--terracotta);
+}
+
+.nav-dropdown.open .work-dropdown-toggle {
+    transform: rotate(180deg);
+}
+
+.work-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 255px;
+    padding: 9px 0;
+    background: var(--white);
+    border-top: 3px solid var(--terracotta);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+    border-radius: 0 0 5px 5px;
+    z-index: 200;
+}
+
+.nav-dropdown:hover .work-dropdown-menu,
+.nav-dropdown:focus-within .work-dropdown-menu,
+.nav-dropdown.open .work-dropdown-menu {
+    display: block;
+}
+
+.work-dropdown-menu a {
+    display: block;
+    padding: 10px 17px;
+    color: var(--charcoal);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: normal;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.work-dropdown-menu a:hover {
+    background: var(--ivory);
+    color: var(--terracotta);
+}
+
+
+.navbar .nav-donate {
+    background: var(--green);
+    color: var(--white);
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+.navbar .nav-donate:hover {
+    background: var(--terracotta);
+    color: var(--white);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--green);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   3. HERO BANNER SLIDER
+========================================= */
+
+.hero-slider {
+    width: 100%;
+    height: 560px;
+    position: relative;
+    overflow: hidden;
+    background: var(--green);
+}
+
+.slider-track {
+    width: 400%;
+    height: 100%;
+    display: flex;
+    transition: transform 0.85s ease-in-out;
+}
+
+.hero-slide {
+    width: 25%;
+    height: 100%;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.hero-slide > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.72),
+        rgba(0,0,0,0.35),
+        transparent
+    );
+}
+
+.banner-caption {
+    max-width: 600px;
+    color: var(--white);
+}
+
+.banner-caption > span {
+    color: #F2B48C;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.banner-caption h1 {
+    font-size: clamp(35px, 4.5vw, 58px);
+    line-height: 1.18;
+    margin: 18px 0;
+}
+
+.banner-caption p {
+    max-width: 510px;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.read-more {
+    display: inline-block;
+    background: var(--terracotta);
+    color: var(--white);
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    background: var(--white);
+    color: var(--green);
+}
+
+.read-more i {
+    margin-left: 6px;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.2);
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.5);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+    transition: 0.3s;
+}
+
+.slider-arrow:hover {
+    background: var(--terracotta);
+}
+
+.slider-arrow.prev {
+    left: 25px;
+}
+
+.slider-arrow.next {
+    right: 25px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 5;
+}
+
+.dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dot.active {
+    background: var(--terracotta);
+    width: 28px;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   4. IMPACT HIGHLIGHTS
+========================================= */
+
+.impact-highlights {
+    background: var(--green);
+    color: var(--white);
+    padding: 30px 5%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.impact-item {
+    padding: 10px;
+}
+
+.impact-item h2 {
+    font-size: 34px;
+    color: #F2B48C;
+}
+
+.impact-item p {
+    font-size: 14px;
+}
+
+
+/* =========================================
+   5. COMMON SECTION HEADING
+========================================= */
+
+.section-label {
+    color: var(--terracotta);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+    padding: 0 15px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.section-heading h2 span,
+.about-content h2 span,
+.support-content h2 span,
+.join-volunteer-content h2 span {
+    color: var(--terracotta);
+}
+
+.section-heading p {
+    color: #666;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: var(--terracotta);
+}
+
+.primary-btn i {
+    margin-left: 7px;
+}
+
+
+/* =========================================
+   6. ABOUT ADNYAN
+========================================= */
+
+.about-home {
+    padding: 90px 7%;
+    background: var(--ivory);
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-content h2 {
+    font-size: 39px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+
+.about-line {
+    width: 65px;
+    height: 4px;
+    background: var(--terracotta);
+    margin: 22px 0;
+}
+
+.about-content p {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--green);
+    font-weight: 700;
+    border-bottom: 2px solid var(--terracotta);
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    color: var(--terracotta);
+}
+
+.about-btn i {
+    margin-left: 5px;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image > img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-experience {
+    position: absolute;
+    left: -25px;
+    bottom: 25px;
+    background: var(--green);
+    color: var(--white);
+    padding: 20px 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.about-experience h3 {
+    font-size: 38px;
+    color: #F2B48C;
+}
+
+.about-experience p {
+    font-size: 13px;
+}
+
+
+/* =========================================
+   7. OUR INITIATIVES
+========================================= */
+
+.initiatives-section {
+    padding: 90px 7%;
+    background: var(--white);
+}
+
+.initiatives-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.initiative-card {
+    background: var(--ivory);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.initiative-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.initiative-card > img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.initiative-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.initiative-content h3 {
+    font-size: 21px;
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.initiative-content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.initiative-content a {
+    color: var(--terracotta);
+    font-weight: 700;
+}
+
+.initiative-content a:hover {
+    color: var(--green);
+}
+
+.initiative-content a i {
+    margin-left: 5px;
+}
+
+.explore-work {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+/* =========================================
+   8. SUPPORT OUR CAUSE / DONATION QR
+========================================= */
+
+.support-section {
+    padding: 80px 7%;
+    background: var(--sage);
+}
+
+.support-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 60px;
+    align-items: center;
+}
+
+.support-content h2 {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.support-content p {
+    color: #555;
+    margin: 15px 0;
+}
+
+.support-content ul {
+    margin: 20px 0 25px 20px;
+    color: #555;
+}
+
+.support-content li {
+    margin-bottom: 10px;
+}
+
+.support-qr-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.support-qr-card h3 {
+    color: var(--green);
+    margin-bottom: 18px;
+}
+
+.qr-image {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+    margin: auto;
+}
+
+.support-qr-card p {
+    font-size: 13px;
+    color: #666;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   9. JOIN US / VOLUNTEER SECTION
+========================================= */
+
+.join-volunteer-section {
+    padding: 85px 7%;
+    background: var(--ivory);
+}
+
+.join-volunteer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.join-volunteer-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.join-volunteer-content h2 {
+    font-size: 40px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+
+.join-volunteer-content p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.join-volunteer-btn {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    padding: 14px 26px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.join-volunteer-btn:hover {
+    background: var(--terracotta);
+}
+
+.join-volunteer-btn i {
+    margin-left: 7px;
+}
+
+
+/* =========================================
+   10. CONTACT SECTION
+========================================= */
+
+.contact-section {
+    padding: 85px 7%;
+    background: var(--white);
+}
+
+.contact-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: var(--ivory);
+    padding: 35px 25px;
+    border-radius: 7px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+.contact-icon {
+    font-size: 32px;
+    color: var(--terracotta);
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.contact-card a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.main-footer {
+    background: var(--green);
+    color: var(--white);
+    padding: 65px 7% 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.7fr 1.2fr;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.footer-brand h2 {
+    font-size: 25px;
+}
+
+.footer-brand p {
+    font-size: 11px;
+}
+
+.footer-description {
+    color: rgba(255,255,255,0.8);
+    font-size: 14px;
+}
+
+
+/* FOOTER SOCIAL ICONS */
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER LINKS */
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #F2B48C;
+}
+
+.footer-links a {
+    display: block;
+    color: rgba(255,255,255,0.85);
+    font-size: 14px;
+    margin-bottom: 11px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #F2B48C;
+}
+
+
+/* FOOTER CONTACT */
+
+.footer-contact p {
+    color: rgba(255,255,255,0.8);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-contact a {
+    transition: 0.3s;
+}
+
+.footer-contact i {
+    margin-right: 7px;
+}
+
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding: 20px 0;
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+}
+
+
+/* =========================================
+   12. BACK TO TOP BUTTON
+========================================= */
+
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 999;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    background: var(--terracotta);
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN - TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .header-container {
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 13px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .logo-area img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo-area h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    /* MOBILE NAVIGATION */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header-container {
+        position: relative;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        gap: 18px;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+
+    /* BANNER */
+
+    .hero-slider {
+        height: 470px;
+    }
+
+
+    /* CONTENT SECTIONS */
+
+    .about-container,
+    .support-container,
+    .join-volunteer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .initiatives-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* IMPACT */
+
+    .impact-highlights {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   14. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* HEADER */
+
+    .header-container {
+        padding: 10px 5%;
+    }
+
+    .logo-area img {
+        width: 62px;
+        height: 62px;
+    }
+
+    .logo-area h2 {
+        font-size: 22px;
+    }
+
+    .logo-area p {
+        font-size: 10px;
+    }
+
+
+    /* BANNER */
+
+    .hero-slider {
+        height: 430px;
+    }
+
+    .banner-overlay {
+        padding: 0 8%;
+    }
+
+    .banner-caption h1 {
+        font-size: 35px;
+    }
+
+    .banner-caption p {
+        font-size: 14px;
+    }
+
+    .banner-caption > span {
+        font-size: 11px;
+    }
+
+    .slider-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    .slider-arrow.prev {
+        left: 10px;
+    }
+
+    .slider-arrow.next {
+        right: 10px;
+    }
+
+
+    /* IMPACT */
+
+    .impact-highlights {
+        padding: 25px 4%;
+        gap: 10px;
+    }
+
+    .impact-item h2 {
+        font-size: 27px;
+    }
+
+    .impact-item p {
+        font-size: 12px;
+    }
+
+
+    /* SECTION SPACING */
+
+    .about-home,
+    .initiatives-section,
+    .support-section,
+    .join-volunteer-section,
+    .contact-section {
+        padding: 60px 6%;
+    }
+
+
+    /* HEADINGS */
+
+    .about-content h2,
+    .support-content h2,
+    .join-volunteer-content h2,
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+
+    /* ABOUT */
+
+    .about-image > img {
+        height: 300px;
+    }
+
+    .about-experience {
+        left: 10px;
+        bottom: 10px;
+    }
+
+
+    /* INITIATIVES */
+
+    .initiatives-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* DONATION */
+
+    .support-qr-card {
+        padding: 22px;
+    }
+
+
+    /* VOLUNTEER */
+
+    .join-volunteer-image img {
+        height: 270px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .main-footer {
+        padding-top: 50px;
+    }
+
+
+    /* BACK TO TOP */
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* =========================================
+   15. OUR IMPACT SECTION
+========================================= */
+
+.impact-section {
+    padding: 75px 7%;
+    background: var(--ivory);
+}
+
+.impact-heading {
+    max-width: 720px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.impact-heading h2 {
+    color: var(--charcoal);
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.impact-heading h2 span {
+    color: var(--terracotta);
+}
+
+.impact-heading p {
+    color: #666;
+    font-size: 15px;
+}
+
+.impact-highlights {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 3%;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.impact-item {
+    padding: 18px 12px;
+    transition: transform 0.3s ease;
+}
+
+.impact-item:hover {
+    transform: translateY(-5px);
+}
+
+.impact-item h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.impact-item p {
+    color: rgba(255,255,255,0.9);
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   16. FINAL CALL TO ACTION
+   Warm ivory background keeps it separate
+   from the dark-green footer.
+========================================= */
+
+.final-cta-section {
+    padding: 75px 7%;
+    background: var(--ivory);
+    color: var(--charcoal);
+    text-align: center;
+    border-top: 1px solid #E5DED1;
+    border-bottom: 1px solid #E5DED1;
+}
+
+.final-cta-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.final-cta-container > span {
+    color: var(--terracotta);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.final-cta-container h2 {
+    color: var(--green);
+    font-size: 40px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+
+.final-cta-container p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #626762;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.final-cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.final-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.cta-volunteer {
+    background: var(--green);
+    color: var(--white);
+    border: 1px solid var(--green);
+}
+
+.cta-volunteer:hover {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+    color: var(--white);
+}
+
+.cta-donate {
+    background: var(--terracotta);
+    color: var(--white);
+    border: 1px solid var(--terracotta);
+}
+
+.cta-donate:hover {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+}
+
+
+/* =========================================
+   17. NEW SECTIONS - RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .impact-highlights {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .impact-section {
+        padding: 60px 6%;
+    }
+
+    .impact-heading h2,
+    .final-cta-container h2 {
+        font-size: 31px;
+    }
+
+    .impact-highlights {
+        padding: 22px 4%;
+        gap: 12px;
+    }
+
+    .impact-item h2 {
+        font-size: 24px;
+    }
+
+    .impact-item p {
+        font-size: 12px;
+    }
+
+    .final-cta-section {
+        padding: 60px 6%;
+    }
+
+    .final-cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .final-cta-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   OUR WORK DROPDOWN - MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .nav-dropdown {
+        width: 100%;
+        display: block;
+    }
+
+    .nav-work-link {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .work-dropdown-toggle {
+        margin-left: 2px;
+    }
+
+    .work-dropdown-menu {
+        position: static;
+        min-width: 0;
+        width: 100%;
+        margin-top: 8px;
+        padding: 5px 0;
+        border-top: 2px solid var(--terracotta);
+        border-radius: 0 0 4px 4px;
+        box-shadow: none;
+        background: var(--ivory);
+    }
+
+    .work-dropdown-menu a {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+}
